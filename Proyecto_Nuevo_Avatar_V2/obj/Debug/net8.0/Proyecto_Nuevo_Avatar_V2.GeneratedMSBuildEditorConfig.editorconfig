@@ -1,0 +1,237 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Proyecto_Nuevo_Avatar_V2
+build_property.RootNamespace = Proyecto_Nuevo_Avatar_V2
+build_property.ProjectDir = C:\Users\x\OneDrive\Escritorio\Proyecto_Nuevo_Avatar_V2\Proyecto_Nuevo_Avatar_V2\Proyecto_Nuevo_Avatar_V2\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\x\OneDrive\Escritorio\Proyecto_Nuevo_Avatar_V2\Proyecto_Nuevo_Avatar_V2\Proyecto_Nuevo_Avatar_V2
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ACA1/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQUNBMVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ACA2/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQUNBMlxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM10_Cursos/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTBfQ3Vyc29zXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM10_Cursos/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTBfQ3Vyc29zXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM10_Cursos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTBfQ3Vyc29zXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM11_Profesores/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTFfUHJvZmVzb3Jlc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM11_Profesores/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTFfUHJvZmVzb3Jlc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM11_Profesores/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTFfUHJvZmVzb3Jlc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM12_Periodos/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTJfUGVyaW9kb3NcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM12_Periodos/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTJfUGVyaW9kb3NcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM12_Periodos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTJfUGVyaW9kb3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM13_Grupos/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTNfR3J1cG9zXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM13_Grupos/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTNfR3J1cG9zXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM13_Grupos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNMTNfR3J1cG9zXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM8_Instituciones/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNOF9JbnN0aXR1Y2lvbmVzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM8_Instituciones/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNOF9JbnN0aXR1Y2lvbmVzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM8_Instituciones/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNOF9JbnN0aXR1Y2lvbmVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM9_Carreras/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNOV9DYXJyZXJhc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM9_Carreras/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNOV9DYXJyZXJhc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM9_Carreras/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNOV9DYXJyZXJhc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Bitacora/Bitacora.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX0JpdGFjb3JhXEJpdGFjb3JhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Modulos/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX01vZHVsb3NcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Modulos/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX01vZHVsb3NcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Modulos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX01vZHVsb3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Parametros/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX1BhcmFtZXRyb3NcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Parametros/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX1BhcmFtZXRyb3NcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Parametros/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX1BhcmFtZXRyb3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Roles/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX1JvbGVzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Roles/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX1JvbGVzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Roles/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX1JvbGVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Usuarios/CambiarContrasena.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX1VzdWFyaW9zXENhbWJpYXJDb250cmFzZW5hLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Usuarios/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX1VzdWFyaW9zXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Usuarios/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX1VzdWFyaW9zXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/ADM_Usuarios/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQURNX1VzdWFyaW9zXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/AyudaySoporte/Ayuda_Soporte.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXl1ZGF5U29wb3J0ZVxBeXVkYV9Tb3BvcnRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/Index/Principal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXhcUHJpbmNpcGFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/IPN1/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSVBOMVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/IPN1/DetalleFactura.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSVBOMVxEZXRhbGxlRmFjdHVyYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/IPN1/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSVBOMVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/IPN2/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSVBOMlxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/IPN2/DetallePago.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSVBOMlxEZXRhbGxlUGFnby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/IPN2/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSVBOMlxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/IPN3/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSVBOM1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/IPN3/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSVBOM1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/Login/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW5cTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/Notificaciones/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90aWZpY2FjaW9uZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/Shared/Components/MenuLateral/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXENvbXBvbmVudHNcTWVudUxhdGVyYWxcRGVmYXVsdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/x/OneDrive/Escritorio/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Proyecto_Nuevo_Avatar_V2/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-f7wiwotqbo
